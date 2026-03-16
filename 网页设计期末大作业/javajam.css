@@ -1,0 +1,61 @@
+html{background-image: url("017d0355c1ed0e6ac7253f36abb243.jpg");}
+body{
+	color: #2E0000;
+	font-family: Verdana;
+}
+header{
+}
+footer{
+	background-color: #D2B48C;
+	color: #000000;
+	padding: 10px;
+	text-align: center;
+}
+
+h1{
+	font-family: Georgia;
+	text-align: center;
+}
+h2{
+	font-family: Georgia;
+}
+h3{
+
+	text-transform: uppercase;
+}
+nav{
+	text-align: center;
+	background-color: #E6D6A9;
+	padding: 10px;
+}
+ul{list-style: none;}
+li{box-sizing: border-box;width: 100px;line-height: 30px; padding:0 10px;color: aliceblue;
+float: left;}
+ul::after{content: "";display: block;clear: both;}
+main{
+	padding: 20px;
+	display: block;
+}
+a{background-color: #D2B48C;border-radius: 20px;}
+a :hover{color: red;}
+#wrapper{
+	text-align: center;
+	width:80%;
+	background-color: #F5F5DC;
+	min-height: 960px;
+	max-width: 2048px;
+	translate: 3px,0;
+	box-shadow: #2E0000;
+}
+#hero{
+	height:300px;
+	color: #f5f5dc;
+	background-image: url(heroroad.jpg);
+}
+news{
+	padding-left: 20%;
+	padding-right: 20%;
+}
+footer{
+	padding: 10px;
+}
